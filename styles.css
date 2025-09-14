@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+
+.navbar {
+  background: rgba(0,0,0,0.7);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.navbar nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 15px 0;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #ffcc00;
+}
+
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1622279457486-62bdeab4cb8e?q=80&w=1600') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+  color: #fff;
+  z-index: 1;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #ffcc00;
+  color: #000;
+  font-weight: 700;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #ffaa00;
+}
+
+.section {
+  max-width: 1000px;
+  margin: 120px auto 40px auto;
+  padding: 20px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  background: rgba(255,255,255,0.9);
+}
+
+.video iframe {
+  width: 100%;
+  height: 350px;
+  border: none;
+}
+
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* Fondo deportivo en todas las páginas */
+.page-bg {
+  background: url('https://images.unsplash.com/photo-1609077078999-0e98d5905a9d?q=80&w=1600') center/cover fixed no-repeat;
+  min-height: 100vh;
+}
+
+/* Mejora del formulario */
+form {
+  display: grid;
+  gap: 15px;
+  max-width: 450px;
+  background: rgba(255,255,255,0.95);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus, textarea:focus {
+  border: 1px solid #ffcc00;
+  box-shadow: 0 0 6px rgba(255,204,0,0.6);
+  outline: none;
+}
+
+button {
+  padding: 12px;
+  background: #ffcc00;
+  color: #000;
+  font-weight: 700;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #ffaa00;
+}
